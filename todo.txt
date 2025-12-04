@@ -1,0 +1,2 @@
+- css
+- create all pages

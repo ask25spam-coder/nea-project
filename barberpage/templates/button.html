@@ -1,6 +1,2 @@
 {# Button fragment. Use with: {% include 'button.html' with label='1' %} or {% include 'button.html' with label='1' url='/path/' %} #}
-{% if url %}
 <a href="{{ url }}" class="button-link">{{ label }}</a>
-{% else %}
-<button type="button">{{ label }}</button>
-{% endif %}

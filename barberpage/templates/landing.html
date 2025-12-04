@@ -11,9 +11,10 @@
 <body>
     <div class="center-wrapper">
         <div class="button-column">
-            {% include 'button.html' with label='Barber login' %}
-            {% include 'button.html' with label='Customer homepage' %}
-            {% include 'button.html' with label='About' url='/barberpage/about/' %}
+            {% include 'button.html' with label='Barber login' url='/barberpage/login/' %}
+            {% include 'button.html' with label='Customer homepage' url='/barberpage/customerhome/' %}
+            {% comment %} {% include 'button.html' with label='About' url='/barberpage/about/' %} {% endcomment %}
+            
         </div>
     </div>
 </body>

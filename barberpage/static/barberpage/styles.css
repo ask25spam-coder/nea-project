@@ -3,13 +3,14 @@ html, body {
     height: 100%;
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fff;
+    background: #818080;
 }
 .center-wrapper {
     min-height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: #333;
 }
 .button-column {
     display: flex;
