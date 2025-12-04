@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'barberpage/styles.css' %}">
+</head>
+<body>
+    <div class="center-wrapper">
+        <div class="button-column">
+            {% include 'button.html' with label='Click Me' %}
+        </div>
+    </div>
+</body>
+</html>
